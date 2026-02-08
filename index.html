@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FULAFIA Business Registration Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <img src="fulafia-logo.png" alt="FULAFIA Logo" class="logo">
+    <h1>Federal University Lafia Business Registration Portal</h1>
+    <p>Official platform for business registration within FULAFIA</p>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="hero" id="home">
+    <h2>Register Your Business with Confidence</h2>
+    <p>Official certification for businesses operating within Federal University Lafia</p>
+    <a href="#register" class="btn btn-primary">Register a Business</a>
+  </div>
+
+  <div class="section" id="about">
+    <h3>About the Platform</h3>
+    <p>
+      This portal provides an official registration system for business owners
+      operating within and around Federal University Lafia.
+      Registered businesses receive a recognized certificate of registration.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>Who Can Register</h3>
+    <ul>
+      <li>FULAFIA Students</li>
+      <li>FULAFIA Staff</li>
+      <li>Community Business Owners</li>
+    </ul>
+  </div>
+
+  <div class="section" id="register">
+    <h3>Business Registration Form</h3>
+    <form id="registrationForm" class="registration-form">
+      <div class="form-group">
+        <label for="businessName">Business Name:</label>
+        <input type="text" id="businessName" name="businessName" placeholder="Enter your business name" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="ownerName">Owner Full Name:</label>
+        <input type="text" id="ownerName" name="ownerName" placeholder="Enter owner full name" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="affiliation">FULAFIA Affiliation:</label>
+        <select id="affiliation" name="affiliation" required>
+          <option value="">Select an option</option>
+          <option value="student">Student</option>
+          <option value="staff">Staff</option>
+          <option value="community">Community</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email address" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="location">Business Location:</label>
+        <input type="text" id="location" name="location" placeholder="Enter business location" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="description">Business Description:</label>
+        <textarea id="description" name="description" rows="4" placeholder="Describe your business" required></textarea>
+      </div>
+      
+      <button type="submit" class="btn btn-primary btn-lg">Submit Registration</button>
+    </form>
+  </div>
+
+  <div class="section" id="contact">
+    <h3>Contact Us</h3>
+    <p>
+      Have questions? Get in touch with us!
+    </p>
+    <p>
+      <strong>Email:</strong> <a href="mailto:amazingladiesinitiative@gmail.com">amazingladiesinitiative@gmail.com</a>
+    </p>
+    <p>
+      <strong>Phone:</strong> <a href="tel:+234XXXXXXXXXX">+234 (XXX) XXX-XXXX</a>
+    </p>
+    <p>
+      <strong>Address:</strong> Federal University Lafia, Nasarawa State, Nigeria
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Federal University Lafia Business Registration Portal</p>
+  <p>All rights reserved. | Contact: amazingladiesinitiative@gmail.com</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
